@@ -56,12 +56,12 @@ a:hover {
 }
 
 .blink {
-    display: inline-block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
     width: 0.55em;
-    height: 1.5em;
-    height: 1lh;
     background-color: #EFEFEF;
-    vertical-align: bottom;
     color: transparent;
     animation: blink 1s step-end infinite;
 }
