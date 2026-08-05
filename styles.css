@@ -56,14 +56,11 @@ a:hover {
 }
 
 .blink {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    right: 0;
-    width: 0.55em;
+    display: inline-block;
+    width: 0.6em;
     background-color: #EFEFEF;
-    color: transparent;
     animation: blink 1s step-end infinite;
+}
 }
 @keyframes blink {
     50% { opacity: 0; }
